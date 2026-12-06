@@ -10,14 +10,14 @@ requires-python = ">=3.12"
 dependencies = [
   "alembic>=1.16,<2",
   "arq>=0.26,<1",
-  "cryptography>=50,<51",
+  "cryptography>=50,<52",
   "fastapi>=0.116,<1",
   "pydriller>=2.10,<3",
   "psycopg[binary]>=3.2,<4",
   "PyJWT[crypto]>=2.10,<3",
   "pydantic-settings>=2.10,<3",
   "sqlalchemy>=2.0,<3",
-  "tree-sitter>=0.25,<0.27",
+  "tree-sitter>=0.25,<0.28",
   "tree-sitter-javascript>=0.25,<0.26",
   "tree-sitter-typescript>=0.23,<0.24",
   "uvicorn[standard]>=0.35,<1",
@@ -26,10 +26,10 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "httpx>=0.28,<1",
-  "mypy>=1.17,<2",
+  "mypy>=1.17,<3",
   "pip-audit>=2.9,<3",
   "pytest>=9.0.3,<10",
-  "pytest-cov>=6.2,<7",
+  "pytest-cov>=6.2,<8",
   "ruff>=0.12,<1",
 ]
 
